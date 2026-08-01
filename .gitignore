@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Local environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Test and coverage output
+.playwright/
+.playwright-cli/
+coverage/
+
+# Editor and OS files
+.vscode/
+.claude/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.tsbuildinfo
